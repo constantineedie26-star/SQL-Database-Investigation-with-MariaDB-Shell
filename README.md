@@ -310,17 +310,17 @@ Completing this lab improved my understanding of how database investigations con
 # 📸 Screenshots
 
 ```markdown
-[List Machines](https://imgur.com/NzB22Er)
+List Machines:https://imgur.com/NzB22Er
 
-[Describe Tables](https://imgur.com/JrdKEit)
+Describe Tables:https://imgur.com/JrdKEit
 
-[OS 2 Machines](https://imgur.com/L8n3eGN)
+OS 2 Machines:https://imgur.com/L8n3eGN
 
-[Finance Department](https://imgur.com/WuTSVex)
+Finance Department:https://imgur.com/WuTSVex
 
-[Sales Department](https://imgur.com/8NKF1Yl)
+Sales Department:https://imgur.com/8NKF1Yl
 
-[South Office Search](https://imgur.com/fmQTF6o)
+South Office Search:https://imgur.com/fmQTF6o
 ```
 
 ---
